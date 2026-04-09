@@ -1,24 +1,24 @@
 # Task Management API (NestJS)
 
-Projeto desenvolvido durante o curso [NestJS Zero to Hero](https://www.udemy.com/course/nestjs-zero-to-hero/), com foco em boas praticas de arquitetura backend usando NestJS e TypeScript.
+Project developed during the [NestJS Zero to Hero](https://www.udemy.com/course/nestjs-zero-to-hero/) course, focused on backend architecture best practices using NestJS and TypeScript.
 
-## Objetivo
+## Goal
 
-Construir uma API REST para gerenciamento de tarefas, aplicando conceitos como:
+Build a REST API for task management, applying concepts such as:
 
-- Modulos, controllers e providers no NestJS
-- Validacao de dados e pipes
-- Persistencia com banco de dados
-- Autenticacao e autorizacao
-- Testes automatizados (unitarios e e2e)
+- Modules, controllers, and providers in NestJS
+- Data validation and pipes
+- Database persistence
+- Authentication and authorization
+- Automated tests (unit and e2e)
 
-## Estado atual
+## Current State
 
-No momento, este repositorio esta na estrutura inicial do NestJS e possui um endpoint basico:
+At the moment, this repository is in the initial NestJS structure and has a basic endpoint:
 
-- `GET /` retorna `Hello World!`
+- `GET /` returns `Hello World!`
 
-## Tecnologias
+## Technologies
 
 - Node.js
 - TypeScript
@@ -26,53 +26,53 @@ No momento, este repositorio esta na estrutura inicial do NestJS e possui um end
 - Jest
 - ESLint + Prettier
 
-## Requisitos
+## Requirements
 
-- Node.js 18+ (recomendado)
-- npm 9+ (ou versao compativel)
+- Node.js 18+ (recommended)
+- npm 9+ (or a compatible version)
 
-## Instalacao
+## Installation
 
 ```bash
 npm install
 ```
 
-## Executando o projeto
+## Running the Project
 
 ```bash
-# modo desenvolvimento
+# development mode
 npm run start:dev
 
-# modo padrao
+# standard mode
 npm run start
 
-# modo producao (apos build)
+# production mode (after build)
 npm run build
 npm run start:prod
 ```
 
-Aplicacao disponivel por padrao em `http://localhost:3000`.
+The application is available by default at `http://localhost:3000`.
 
-## Scripts uteis
+## Useful Scripts
 
 ```bash
 # lint
 npm run lint
 
-# formatacao
+# formatting
 npm run format
 
-# testes unitarios
+# unit tests
 npm run test
 
-# testes end-to-end
+# end-to-end tests
 npm run test:e2e
 
-# cobertura de testes
+# test coverage
 npm run test:cov
 ```
 
-## Estrutura basica
+## Basic Structure
 
 ```text
 src/
@@ -84,20 +84,20 @@ test/
   app.e2e-spec.ts
 ```
 
-## Proximos passos (curso)
+## Next Steps (Course)
 
-- Criar modulo de tarefas
-- Implementar CRUD de tarefas
-- Adicionar validacoes de entrada
-- Integrar banco de dados
-- Implementar autenticacao com JWT
-- Proteger rotas por usuario
+- Create a tasks module
+- Implement task CRUD
+- Add input validations
+- Integrate a database
+- Implement JWT authentication
+- Protect routes per user
 
-## Referencias
+## References
 
 - [Curso NestJS Zero to Hero](https://www.udemy.com/course/nestjs-zero-to-hero/)
-- [Documentacao oficial do NestJS](https://docs.nestjs.com)
+- [Official NestJS documentation](https://docs.nestjs.com)
 
-## Licenca
+## License
 
-Uso educacional para estudos do curso.
+Educational use for course studies.
