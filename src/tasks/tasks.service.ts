@@ -1,4 +1,4 @@
-import { HttpStatus, Injectable } from '@nestjs/common';
+import { HttpStatus, Injectable, NotFoundException } from '@nestjs/common';
 import { randomUUID } from 'crypto';
 import { CreateTaskDto } from './dto/create-task.dto';
 import { GetTasksFilterDto } from './dto/get-tasks-filter.dto';
@@ -28,7 +28,11 @@ export class TasksService {
   }
 
   getTaskById(id: string): Task {
-    return this.tasks.find((task) => task.id === id)!;
+    const task = this.tasks.find((task) => task.id === id)!;
+
+    if (!task) throw new NotFoundException(`Task with ID ${id} was not found`);
+
+    return task;
   }
 
   deleteTaskById(id: string): { status: HttpStatus; message: string } {
@@ -44,6 +48,10 @@ export class TasksService {
     status: TaskStatus,
   ): { status: HttpStatus; task: Task } {
     const taskToBeUpdated: Task = this.getTaskById(id);
+
+    if (!taskToBeUpdated)
+      throw new NotFoundException(`Task with ID ${id} was not found`);
+
     taskToBeUpdated.status = status;
 
     return {
